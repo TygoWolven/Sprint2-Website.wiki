@@ -18,4 +18,6 @@ Dan als laatste, de breakdown schetsen. Hierin ga je ook gedetailleerd aan de sl
 ![Geselecteerde foto](https://github.com/Shannafdnd/the-client-website/assets/144010858/f389c27e-4335-4f2c-ab89-94bbf4510106)
 ![MicrosoftTeams-image (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/da481acb-774f-4728-8061-6e3957494302)
 
-#Feedback van een Tweedejaars
+# Feedback van een Tweedejaars
+
+De schetsen zien er netjes uit, maar begin ook eens vanuit mobile first te schetsen. Dit kan je mogelijk op nieuwe ideeën brengen, en het is altijd makkelijker om van mobile naar desktop te bouwen dan andersom. Maak ook vaker gebruik van kleuren in je schetsen, om bijvoorbeeld bepaalde elementen te benoemen.
