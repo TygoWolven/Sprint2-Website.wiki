@@ -4,7 +4,7 @@ Bij alle code spring je in a.d.h.v. een TAB.
 
 Gebruik dus geen spatie, of dubbele spaties.
 
-<!-- Code Voorbeeld -->
+```html
             <ul>
                 <li>
                     <h3>Boek 7 - Karel de meeuw</h3>
@@ -32,6 +32,7 @@ Gebruik dus geen spatie, of dubbele spaties.
                 </li>
             </ul>
 
+```
 
 **2. Attributen**
 
