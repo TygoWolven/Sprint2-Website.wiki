@@ -71,5 +71,32 @@ Dus niet "ad-btn" maar "advertisement-button".
 
 </section>
 ```
+
+**3. Section Comments**
+
+Geef bij je code uitleg in comments.
+
+Laat dus geen code rondslingeren zonder informatie.
+
+```css
+/* Vanaf hier ga ik de scrollbar vormgeven van de website. */
+
+body::-webkit-scrollbar {
+    width: 20px;
+}
+
+body::-webkit-scrollbar-thumb {
+    border-style: solid;
+    border-width: 4px;
+    border-color: var(--sidebar-color);
+    border-radius: 8px;
+    background-color: var(--toggle-color);
+}
+
+body::-webkit-scrollbar-track {
+    border-radius: 6px; 
+    background-color: var(--sidebar-color);
+}
+```
             
 
