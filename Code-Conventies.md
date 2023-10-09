@@ -1,6 +1,6 @@
 ## Conventie 1
 
-Inspringen
+**Inspringen**
 
 Bij alle code spring je in a.d.h.v. een TAB.
 
