@@ -1,6 +1,4 @@
-## Conventie 1
-
-**Inspringen**
+**1. Inspringen**
 
 Bij alle code spring je in a.d.h.v. een TAB.
 
@@ -33,13 +31,10 @@ Gebruik dus geen spatie, of dubbele spaties.
                     <img src="./image/book-4.png" alt="Boek-voorkant">
                 </li>
             </ul>
+
+
+**2. Attributen**
+
+Gebruik zo specifiek mogelijke selectors. Vermijd zoveel mogelijk id's. Spreek eerder een class aan. 
             
 
-
-## Conventie 2
-
-## Conventie 3
-
-## Conventie 4
-
-## Conventie 5
