@@ -7,7 +7,7 @@ Bij alle code spring je in a.d.h.v. een TAB.
 Gebruik dus geen spatie, of dubbele spaties.
 
 <!-- Code Voorbeeld -->
-<ul>
+            <ul>
                 <li>
                     <h3>Boek 7 - Karel de meeuw</h3>
                     <ul>
@@ -32,7 +32,7 @@ Gebruik dus geen spatie, of dubbele spaties.
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
                     <img src="./image/book-4.png" alt="Boek-voorkant">
                 </li>
-</ul>
+            </ul>
             
 
 
