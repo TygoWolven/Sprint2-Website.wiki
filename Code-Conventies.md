@@ -69,7 +69,7 @@ Dus niet "ad-btn" maar "advertisement-button".
         <h2>© 2019 Openbare Bibliotheek Amsterdam</h2>
         <p>Powered by Iguana [v. 4.5 SP1 (BETA) build 4.5.02.]</p>
 
-        </section>
+</section>
 ```
             
 
