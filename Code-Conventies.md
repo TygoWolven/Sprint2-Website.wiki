@@ -36,6 +36,40 @@ Gebruik dus geen spatie, of dubbele spaties.
 
 **2. Attributen**
 
-Gebruik zo specifiek mogelijke selectors. Vermijd zoveel mogelijk id's. Spreek eerder een class aan. 
+Gebruik de selectors zo specifiek mogelijk.
+
+Gebruik dus zelden id's, spreek eerder een class aan.
+
+```css
+.child-overview > ul > li {
+    background-color: var(--sidebar-color);
+    padding: 1em;
+    margin: 1em;
+    min-width: 30em;
+  
+    /* In de list items ga ik werken met grid, de grid start hier. */
+
+    display: grid;
+    grid-template-columns: 1fr 3fr; 
+    grid-template-areas: 
+        "titel titel"
+        "afbeelding tekst";
+}
+```
+
+**3. Classnamen**
+
+Bedenk engelse specifieken namen.
+
+Dus niet "ad-btn" maar "advertisement-button".
+
+```html
+<section class="copyright">
+
+        <h2>© 2019 Openbare Bibliotheek Amsterdam</h2>
+        <p>Powered by Iguana [v. 4.5 SP1 (BETA) build 4.5.02.]</p>
+
+        </section>
+```
             
 
