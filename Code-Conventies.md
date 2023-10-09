@@ -72,7 +72,7 @@ Dus niet "ad-btn" maar "advertisement-button".
 </section>
 ```
 
-**3. Section Comments**
+**4. Section Comments**
 
 Geef bij je code uitleg in comments.
 
@@ -99,4 +99,31 @@ body::-webkit-scrollbar-track {
 }
 ```
             
+**5. Witruimtes**
+
+Begin je een nieuw onderdeel? Gebruik 1 Enter witruimte.
+
+Gebruik niet meer dan 1 Enter, en laat geen plekken zonder witruimte.
+
+```html
+<section class="welcome-info">
+
+            <h1>Welkom, Amber!</h1>
+            <p>Welkom op uw persoonlijke pagina van de website van OBA.</p>
+            <p id="welkom1">Op deze pagina kunt u uw materialen verlengen, uw reserveringen bekijken en uw uitleengeschiedenis raadplegen. Daarnaast kunt u voortaan ook:</p>
+            
+            <ul>
+                <li>Openstaande bedragen betalen via iDEAL.</li>
+                <li>Via de <a href="./depositos.html">deposito's</a> een tegoed op uw pas zetten, waarmee u toekomstige boetes, leengeld, etc. kunt afrekenen.</li>
+                <li>Uw persoonlijke gegevens aanpassen, zoals uw e-mailadres of uw pincode.</li>
+                <li>Een alias kiezen, in te vullen bij uw persoonlijke gegevens.</li>
+                <li>Andere leners aan uw eigen account koppelen. Hiermee kunt u toegang krijgen tot een <a href="./familieoverzicht.html">overzicht</a> van uw kinderen, zonder dat u voor elke pas apart hoeft in te loggen. Klik voor meer uitleg bij de optie gerelateerde gebruikers.</li> 
+            </ul>
+
+            <p id="welkom2">Klik op een optie in het menu aan de linkerkant van deze pagina om toegang te krijgen tot de gewenste categorie.</p>
+
+        </section>
+```
+
+
 
