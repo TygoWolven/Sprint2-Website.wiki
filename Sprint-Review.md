@@ -1,3 +1,3 @@
-## Feedback van de opdrachtgever
+## Feedback van de Opdrachtgever
 
 Je gemaakte werk ziet er _duidelijk en overzichtelijk_ uit. Misschien is het een leuk idee als je _meer functionaliteiten_ toevoegt die je verder de website in leiden. Iets wat ik wel graag anders zou willen zien zijn de _scrollbars._ Op een mobiel device spreekt het al voor zich dat je moet scrollen, dus zijn de scrollbars overbodig. Je kan bijvoorbeeld _pijltjes_ in de plaats gebruiken hiervoor.
