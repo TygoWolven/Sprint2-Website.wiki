@@ -1,1 +1,1 @@
-In deze wiki staan de [debriefing voor de OBA](https://github.com/TygoWolven/the-client-website/wiki/Debriefing-OBA) en de [ontwerpschetsen](https://github.com/TygoWolven/the-client-website/wiki/Ontwerpschetsen) ter inspiratie voor ons project.
+In deze wiki is mijn gehele development-lifecycle van dit project te zien.
